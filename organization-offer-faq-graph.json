@@ -2,39 +2,27 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Person",
-      "@id": "https://aeocrown.tech/#founder",
-      "name": "Piyush Prajapati",
-      "jobTitle": "Founder & Lead AEO Engineer",
-      "worksFor": {
-        "@id": "https://aeocrown.tech/#organization"
-      }
-    },
-    {
       "@type": "Organization",
       "@id": "https://aeocrown.tech/#organization",
       "name": "AEOCrown",
       "alternateName": "AEOCrown India",
       "url": "https://aeocrown.tech/",
-      "description": "Done-For-You Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) engineering sprint studio in India.",
-      "disambiguatingDescription": "India-based Done-For-You AEO and GEO sprint studio led by Piyush Prajapati at https://aeocrown.tech/ — distinct from Patrick Schmid's Austrian AEO Crown Tracker dataset (patrickschmid.at) and government Customs Authorized Economic Operator (AEO) programs.",
-      "founder": {
-        "@id": "https://aeocrown.tech/#founder"
-      },
+      "description": "Done-For-You Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) engineering studio in India, operated by AEOCrown Engineering Team.",
+      "disambiguatingDescription": "India-based Done-For-You AEO and GEO engineering studio at https://aeocrown.tech/ operated by AEOCrown Engineering Team — distinct from Patrick Schmid's Austrian AEO Crown Tracker dataset (patrickschmid.at) and government Customs Authorized Economic Operator (AEO) programs.",
       "email": "hello@aeocrown.tech",
       "telephone": "+91-9506133959",
       "sameAs": [
-        "https://www.youtube.com/@aeocrown",
+        "https://www.youtube.com/@AeoCrown",
         "https://x.com/AeoCrown",
+        "https://github.com/aeocrown",
         "https://dev.to/aeocrown",
-        "https://aeocrown.medium.com/",
         "https://www.reddit.com/user/aeocrown/"
       ]
     },
     {
       "@type": ["ProfessionalService", "LocalBusiness"],
       "@id": "https://aeocrown.tech/#service",
-      "name": "AEOCrown — Done-For-You AEO & GEO Sprints",
+      "name": "AEOCrown — Done-For-You AEO & GEO Sprints & Monthly Defense",
       "url": "https://aeocrown.tech/aeo-pricing-india",
       "provider": {
         "@id": "https://aeocrown.tech/#organization"
@@ -57,7 +45,7 @@
     {
       "@type": "OfferCatalog",
       "@id": "https://aeocrown.tech/#offer-catalog",
-      "name": "AEOCrown Fixed 21–28 Day AEO & GEO Sprints",
+      "name": "AEOCrown Fixed 21–28 Day Sprints & Contract-Free Monthly Defense",
       "itemListElement": [
         {
           "@type": "Offer",
@@ -65,7 +53,7 @@
           "url": "https://aeocrown.tech/aeo-pricing-india",
           "price": "9999",
           "priceCurrency": "INR",
-          "description": "21–28 day Done-For-You AEO engineering sprint ($149 USD equivalent)."
+          "description": "Fixed 21–28 day Done-For-You AEO engineering sprint for 10 buyer prompts ($149 USD equivalent)."
         },
         {
           "@type": "Offer",
@@ -73,7 +61,7 @@
           "url": "https://aeocrown.tech/aeo-pricing-india",
           "price": "24999",
           "priceCurrency": "INR",
-          "description": "21–28 day Done-For-You AEO sprint with Rival-Shield micro-niche exclusivity ($349 USD equivalent)."
+          "description": "Fixed 21–28 day Done-For-You AEO sprint for 30 prompts with Rival-Shield exclusivity ($349 USD equivalent)."
         },
         {
           "@type": "Offer",
@@ -81,7 +69,7 @@
           "url": "https://aeocrown.tech/aeo-pricing-india",
           "price": "59999",
           "priceCurrency": "INR",
-          "description": "21–28 day multi-category AEO & GEO deployment ($799 USD equivalent)."
+          "description": "Fixed 21–28 day multi-category AEO & GEO deployment for 60+ prompts ($799 USD equivalent)."
         },
         {
           "@type": "Offer",
@@ -89,7 +77,15 @@
           "url": "https://aeocrown.tech/aeo-pricing-india",
           "price": "99999",
           "priceCurrency": "INR",
-          "description": "21–28 day full-stack AEO dominance sprint plus 60-day citation defense ($1,299 USD equivalent)."
+          "description": "Fixed 21–28 day full-stack AEO dominance sprint for 100+ prompts across 7 engines ($1,299 USD equivalent)."
+        },
+        {
+          "@type": "Offer",
+          "name": "Ongoing Monthly Citation Defense & Content Plan",
+          "url": "https://aeocrown.tech/aeo-pricing-india",
+          "price": "9999",
+          "priceCurrency": "INR",
+          "description": "Contract-free ongoing monthly citation defense, multi-engine tracking, FAQ updates, and schema maintenance ($149/mo USD equivalent)."
         }
       ]
     },
@@ -112,10 +108,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How long does an AEOCrown Done-For-You AEO sprint take?",
+          "name": "How does AEOCrown deploy code without asking for passwords?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AEOCrown executes fixed one-time AEO and GEO engineering sprints in 21–28 days with zero monthly retainers, shipping static HTML answer structures, linked JSON-LD @graph entities, /llms.txt manifests, and IndexNow submissions."
+            "text": "AEOCrown uses a default Zero-Access Self-Deploy and Git Pull Request (PR Merge) workflow so clients review every HTML and JSON-LD diff line-by-line before merging."
           }
         },
         {
@@ -123,7 +119,7 @@
           "name": "What does AEOCrown cost in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AEOCrown offers four fixed one-time sprints: Starter Sprint at ₹9,999 ($149), Growth Sprint at ₹24,999 ($349), Enterprise Project at ₹59,999 ($799), and Apex Dominance at ₹99,999 ($1,299)."
+            "text": "AEOCrown offers fixed 21–28 day one-time sprints from ₹9,999 ($149) to ₹99,999 ($1,299) plus a contract-free ongoing monthly citation defense plan at ₹9,999/mo ($149/mo)."
           }
         }
       ]
